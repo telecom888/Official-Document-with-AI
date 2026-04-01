@@ -1,0 +1,9 @@
+Flask==3.1.0
+Flask-Cors==5.0.1
+python-docx==1.1.2
+openai==1.68.2
+reportlab==4.4.1
+pywebview==5.3.1
+requests==2.32.3
+pyinstaller==6.11.1
+Pillow==10.4.0

@@ -1,0 +1,17 @@
+{
+  "name": "govpage",
+  "version": "1.0.0",
+  "description": "党政机关公文智能处理系统",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && python app.py",
+    "build": "cd frontend && npm run build",
+    "postinstall": "cd frontend && npm install"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
